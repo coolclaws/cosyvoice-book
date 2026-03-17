@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <rect x="4" y="18" width="10" height="12" rx="2" stroke="#f97316" stroke-width="2"/>
+  <rect x="19" y="18" width="10" height="12" rx="2" stroke="#f97316" stroke-width="2"/>
+  <rect x="34" y="18" width="10" height="12" rx="2" stroke="#f97316" stroke-width="2"/>
+  <path d="M14 24h5M29 24h5" stroke="#f97316" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <defs><marker id="arrow" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L6 3L0 6z" fill="#f97316"/></marker></defs>
+</svg>
